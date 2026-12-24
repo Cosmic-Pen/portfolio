@@ -87,7 +87,10 @@
     "subtitle": "Filter by area",
     "filterLabel": "Filter featured projects by area",
     "caseStudyTitle": "Project case study",
-    "caseStudySubtitle": "Project summary, role, tools and current status.",
+    "caseStudyWork": "What I worked on",
+    "caseStudyLearning": "What I learned",
+    "caseStudyTools": "Technologies and project areas",
+    "caseStudyScope": "Scope and validation",
     "filterAll": "All",
     "filterNetworkSecurity": "Networks & Security",
     "filterDevelopment": "Development",
@@ -108,8 +111,7 @@
       "research": "Research prototype",
       "inProgress": "In progress",
       "study": "Study · 2026/2027",
-      "studyInProgress": "Study & marketplace in progress · 2026/2027",
-      "comingSoon": "Project material coming soon"
+      "studyInProgress": "Study & marketplace in progress · 2026/2027"
     },
     "category": {
       "networkSecurity": "Networks & Security",
@@ -121,34 +123,97 @@
     "items": {
       "wids": {
         "title": "Wi-Fi Intrusion Detection System (WIDS)",
-        "outcome": "Research prototype for detecting deauthentication/disassociation and Evil Twin activity from Wi-Fi traffic. Extracts 4-gram features over 10-second windows, compares Random Forest, Decision Tree and Isolation Forest, and uses an IEEE 802.11 monitor-mode testbed and the AWID dataset."
+        "outcome": "An anomaly-based study of selected Wi-Fi threats using traffic from an IEEE 802.11 monitor-mode testbed and the AWID dataset.",
+        "caseStudy": {
+          "work": [
+            "Analyzed deauthentication/disassociation, flooding, and Evil Twin activity.",
+            "Extracted 4-gram features over 10-second traffic windows.",
+            "Compared Random Forest, Decision Tree, and Isolation Forest approaches."
+          ],
+          "learning": [
+            "Wi-Fi traffic analysis in monitor mode and 802.11 behavior.",
+            "Window-based feature extraction and comparing model approaches for anomaly detection."
+          ]
+        }
       },
       "wips": {
         "title": "Wi-Fi Intrusion Prevention with PPO (WIPS)",
-        "outcome": "A PPO agent selects from seven Wi-Fi defense actions at 10-second intervals in a simulator calibrated against a virtual lab. The study considers Deauth, Evil Twin and botnet scenarios; it has not been validated in a live, closed-loop network."
+        "outcome": "A simulation study of PPO-based Wi-Fi defense, with actions evaluated against selected attack scenarios.",
+        "caseStudy": {
+          "work": [
+            "Modeled seven Wi-Fi defense actions selected by a PPO agent at 10-second intervals.",
+            "Used a simulator calibrated against a virtual lab to consider Deauth, Evil Twin, and botnet scenarios."
+          ],
+          "learning": [
+            "How PPO can select defensive actions in a simulated wireless-security setting.",
+            "Why simulated decisions and live, closed-loop validation are distinct evaluation stages."
+          ],
+          "scope": "The work was evaluated in simulation and a virtual-lab context; it was not validated in a live, closed-loop Wi-Fi network."
+        }
       },
       "gan-sr": {
         "title": "GAN Image Super-Resolution",
-        "outcome": "Built a Python-based GAN image super-resolution prototype that upscales images by 4×. The project used 200,000+ images and evaluated reconstruction quality with PSNR, SSIM and MSE."
+        "outcome": "A Python GAN prototype for 4× image upscaling, evaluated with PSNR, SSIM, and MSE on a dataset of 200,000+ images.",
+        "caseStudy": {
+          "work": [
+            "Built a Python-based GAN super-resolution prototype.",
+            "Upscaled images by 4× using a dataset of 200,000+ images.",
+            "Evaluated reconstruction quality with PSNR, SSIM, and MSE."
+          ],
+          "learning": [
+            "GAN-based image super-resolution and image reconstruction.",
+            "Using quantitative metrics to assess image quality."
+          ]
+        }
       },
       "realtime-chat": {
         "title": "Real-Time Chat Platform",
-        "outcome": "Real-time messaging with WebSockets, React front end, and MySQL persistence."
+        "outcome": "A full-stack chat project using WebSockets for real-time messaging, with a React front end and MySQL persistence.",
+        "caseStudy": {
+          "work": [
+            "Built a real-time chat platform using Node.js, React, WebSockets, and MySQL."
+          ],
+          "learning": [
+            "Real-time client-server communication with WebSockets.",
+            "Connecting a front end, application server, and persistent database."
+          ]
+        }
       },
       "smart-campus": {
         "title": "IoT Solar & Climate Monitoring",
-        "outcome": "Hackathon Falsafa project combining solar monitoring, climate automation and presence detection with a real-time web platform."
+        "outcome": "A Hackathon Falsafa project led by me, bringing together solar monitoring, climate automation, presence detection, and a real-time web platform.",
+        "caseStudy": {
+          "work": [
+            "Led the project team at Hackathon Falsafa.",
+            "Worked across solar monitoring, climate automation, and presence detection.",
+            "Contributed to the project's real-time web platform."
+          ],
+          "learning": [
+            "Coordinating project work across connected monitoring, automation, and sensing features.",
+            "Exploring how IoT project functions can be represented in a real-time web platform."
+          ]
+        }
       },
       "leaflancer": {
         "title": "Leaflancer — Business Study & Marketplace",
-        "outcome": "Entrepreneurial study covering market analysis, a business model and a financing plan, alongside an in-progress Django and Next.js freelancing marketplace with two-step sign-up using MetaMask and Google."
+        "outcome": "An entrepreneurial study and an in-progress freelancing marketplace built with Django and Next.js, with a two-step sign-up using MetaMask and Google.",
+        "caseStudy": {
+          "work": [
+            "Prepared a market analysis, business model, and financing plan for the entrepreneurial study.",
+            "Developing the freelancing marketplace with Django and Next.js.",
+            "Working on a two-step sign-up flow using MetaMask and Google."
+          ],
+          "learning": [
+            "Connecting business planning with product scope and implementation.",
+            "Exploring full-stack development and sign-up flows that use external identity options."
+          ]
+        }
       }
     }
   },
   "development": {
     "title": "Full-Stack & Software Development",
-    "subtitle": "Selected full-stack, real-time and machine-learning projects.",
-    "comingSoon": "Repository and media — coming soon"
+    "subtitle": "Selected full-stack, real-time and machine-learning projects."
   },
   "robotics": {
     "title": "IoT & Connected Systems",
@@ -158,8 +223,7 @@
     "climateAutomation": "Climate automation",
     "presenceDetection": "Presence detection",
     "realtimePlatform": "Real-time web platform",
-    "galleryPlaceholder": "Event and project media — coming soon",
-    "comingSoon": "Diagrams and gallery — coming soon"
+    "galleryPlaceholder": "Event and project media — coming soon"
   },
   "experience": {
     "title": "Experience",

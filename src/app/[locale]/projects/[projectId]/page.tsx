@@ -21,18 +21,20 @@ export default async function ProjectDetailPage({ params }: Props) {
   if (!project) notFound();
 
   const t = await getTranslations("projects");
+  const item = t.raw(`items.${project.id}`) as {
+    title: string;
+    outcome: string;
+  };
 
   return (
     <>
       <PageHeader
-        title={t("caseStudyTitle")}
-        subtitle={t("caseStudySubtitle")}
+        eyebrow={t("caseStudyTitle")}
+        title={item.title}
+        subtitle={item.outcome}
       />
       <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6">
-        <ProjectSection
-          project={project}
-          comingSoonLabel={t("status.comingSoon")}
-        />
+        <ProjectSection project={project} />
         <Link
           href="/projects"
           className="mt-6 inline-block text-sm font-medium text-accent-cyan hover:underline"

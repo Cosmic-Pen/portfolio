@@ -18,10 +18,7 @@ export function RoboticsSections() {
   return (
     <div className="mx-auto max-w-6xl space-y-8 px-4 py-12 sm:px-6">
       {smartCampus && (
-        <ProjectSection
-          project={smartCampus}
-          comingSoonLabel={robotics("comingSoon")}
-        />
+        <ProjectSection project={smartCampus} />
       )}
 
       <div className="rounded-xl border border-border bg-bg-elevated p-8">

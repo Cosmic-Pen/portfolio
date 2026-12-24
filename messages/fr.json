@@ -87,7 +87,10 @@
     "subtitle": "Filtrer par domaine",
     "filterLabel": "Filtrer les projets en vedette par domaine",
     "caseStudyTitle": "Étude de cas",
-    "caseStudySubtitle": "Résumé du projet, rôle, outils et état d'avancement.",
+    "caseStudyWork": "Travail réalisé",
+    "caseStudyLearning": "Ce que j'ai appris",
+    "caseStudyTools": "Technologies et axes du projet",
+    "caseStudyScope": "Portée et validation",
     "filterAll": "Tous",
     "filterNetworkSecurity": "Réseaux & sécurité",
     "filterDevelopment": "Développement",
@@ -108,8 +111,7 @@
       "research": "Prototype de recherche",
       "inProgress": "En cours",
       "study": "Étude · 2026/2027",
-      "studyInProgress": "Étude et marketplace en cours · 2026/2027",
-      "comingSoon": "Documentation du projet à venir"
+      "studyInProgress": "Étude et marketplace en cours · 2026/2027"
     },
     "category": {
       "networkSecurity": "Réseaux & sécurité",
@@ -121,34 +123,97 @@
     "items": {
       "wids": {
         "title": "Système de détection d'intrusions Wi-Fi (WIDS)",
-        "outcome": "Prototype de recherche visant à détecter les activités de désauthentification/désassociation et Evil Twin dans le trafic Wi-Fi. Extraction de caractéristiques 4-grammes sur des fenêtres de 10 secondes, comparaison Random Forest, Decision Tree et Isolation Forest, avec un testbed IEEE 802.11 en mode moniteur et le jeu de données AWID."
+        "outcome": "Étude fondée sur la détection d'anomalies dans le trafic Wi-Fi, à partir d'un testbed IEEE 802.11 en mode moniteur et du jeu de données AWID.",
+        "caseStudy": {
+          "work": [
+            "Analyse d'activités de désauthentification/désassociation, de flooding et d'Evil Twin.",
+            "Extraction de caractéristiques 4-grammes sur des fenêtres de trafic de 10 secondes.",
+            "Comparaison des approches Random Forest, Decision Tree et Isolation Forest."
+          ],
+          "learning": [
+            "Analyse du trafic Wi-Fi en mode moniteur et des comportements IEEE 802.11.",
+            "Extraction de caractéristiques par fenêtre et comparaison de modèles pour la détection d'anomalies."
+          ]
+        }
       },
       "wips": {
         "title": "Prévention d'intrusions Wi-Fi par PPO (WIPS)",
-        "outcome": "Un agent PPO choisit parmi sept actions de défense Wi-Fi à intervalles de 10 secondes dans un simulateur calibré à partir d'un laboratoire virtuel. L'étude considère des scénarios Deauth, Evil Twin et botnet ; aucune validation en réseau réel avec boucle de contrôle n'a été effectuée."
+        "outcome": "Étude par simulation d'une défense Wi-Fi utilisant PPO, avec des actions évaluées sur plusieurs scénarios d'attaque.",
+        "caseStudy": {
+          "work": [
+            "Modélisation de sept actions de défense Wi-Fi choisies par un agent PPO toutes les 10 secondes.",
+            "Utilisation d'un simulateur calibré à partir d'un laboratoire virtuel pour étudier des scénarios Deauth, Evil Twin et botnet."
+          ],
+          "learning": [
+            "Sélection d'actions défensives par PPO dans un environnement de sécurité Wi-Fi simulé.",
+            "Différence entre l'évaluation par simulation et la validation en boucle fermée sur un réseau réel."
+          ],
+          "scope": "Le projet a été évalué par simulation et dans un contexte de laboratoire virtuel ; il n'a pas été validé sur un réseau Wi-Fi réel en boucle fermée."
+        }
       },
       "gan-sr": {
         "title": "Super-résolution d'images par GAN",
-        "outcome": "Prototype Python de super-résolution d'images par GAN, avec un agrandissement ×4. Le projet utilise plus de 200 000 images et évalue la qualité de reconstruction avec PSNR, SSIM et MSE."
+        "outcome": "Prototype Python par GAN pour l'agrandissement ×4, évalué avec PSNR, SSIM et MSE sur un jeu de plus de 200 000 images.",
+        "caseStudy": {
+          "work": [
+            "Réalisation d'un prototype de super-résolution par GAN en Python.",
+            "Agrandissement des images ×4 à partir d'un jeu de plus de 200 000 images.",
+            "Évaluation de la qualité de reconstruction avec PSNR, SSIM et MSE."
+          ],
+          "learning": [
+            "Super-résolution d'images et reconstruction par GAN.",
+            "Utilisation de métriques quantitatives pour évaluer la qualité d'image."
+          ]
+        }
       },
       "realtime-chat": {
         "title": "Plateforme de chat temps réel",
-        "outcome": "Messagerie temps réel avec WebSockets, React et persistance MySQL."
+        "outcome": "Projet full-stack de messagerie temps réel utilisant WebSockets, avec une interface React et une persistance MySQL.",
+        "caseStudy": {
+          "work": [
+            "Réalisation d'une plateforme de chat temps réel avec Node.js, React, WebSockets et MySQL."
+          ],
+          "learning": [
+            "Communication temps réel entre client et serveur avec WebSockets.",
+            "Connexion d'une interface, d'un serveur applicatif et d'une base de données persistante."
+          ]
+        }
       },
       "smart-campus": {
         "title": "Suivi solaire et climatique par IoT",
-        "outcome": "Projet du hackathon Falsafa réunissant suivi solaire, automatisation climatique et détection de présence dans une plateforme web temps réel."
+        "outcome": "Projet du hackathon Falsafa que j'ai dirigé, réunissant suivi solaire, automatisation climatique, détection de présence et plateforme web temps réel.",
+        "caseStudy": {
+          "work": [
+            "Direction de l'équipe projet au hackathon Falsafa.",
+            "Travail autour du suivi solaire, de l'automatisation climatique et de la détection de présence.",
+            "Contribution à la plateforme web temps réel du projet."
+          ],
+          "learning": [
+            "Coordination d'un projet autour du suivi connecté, de l'automatisation et de la détection.",
+            "Exploration de la représentation des fonctions IoT dans une plateforme web temps réel."
+          ]
+        }
       },
       "leaflancer": {
         "title": "Leaflancer — Étude et marketplace",
-        "outcome": "Étude entrepreneuriale couvrant l'analyse de marché, le modèle économique et le plan de financement, associée à une marketplace de freelancing en cours avec Django et Next.js et une inscription en deux étapes via MetaMask et Google."
+        "outcome": "Étude entrepreneuriale et marketplace de freelancing en cours avec Django et Next.js, proposant une inscription en deux étapes via MetaMask et Google.",
+        "caseStudy": {
+          "work": [
+            "Préparation d'une analyse de marché, d'un modèle économique et d'un plan de financement.",
+            "Développement en cours de la marketplace avec Django et Next.js.",
+            "Travail sur un parcours d'inscription en deux étapes avec MetaMask et Google."
+          ],
+          "learning": [
+            "Lien entre planification entrepreneuriale, périmètre produit et réalisation.",
+            "Développement full-stack et parcours d'inscription utilisant des options d'identité externes."
+          ]
+        }
       }
     }
   },
   "development": {
     "title": "Développement full-stack & logiciel",
-    "subtitle": "Projets sélectionnés en full-stack, temps réel et machine learning.",
-    "comingSoon": "Dépôt et médias — bientôt"
+    "subtitle": "Projets sélectionnés en full-stack, temps réel et machine learning."
   },
   "robotics": {
     "title": "IoT & systèmes connectés",
@@ -158,8 +223,7 @@
     "climateAutomation": "Automatisation climatique",
     "presenceDetection": "Détection de présence",
     "realtimePlatform": "Plateforme web temps réel",
-    "galleryPlaceholder": "Médias événements et projets — bientôt",
-    "comingSoon": "Schémas et galerie — bientôt"
+    "galleryPlaceholder": "Médias événements et projets — bientôt"
   },
   "experience": {
     "title": "Expérience",
