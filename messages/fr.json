@@ -29,8 +29,7 @@
     "label": "Certifications et accréditations",
     "ccna": "CCNA — obtenu",
     "ccnp": "CCNP Enterprise — en cours",
-    "cyberOps": "Cisco CyberOps — en cours",
-    "industrial": "Cisco Industrial Networking — en cours",
+    "cyberOps": "Cisco CyberOps — obtenu",
     "huawei": "Huawei ICT Competition — en cours",
     "credly": "Voir tout sur Credly"
   },
@@ -79,12 +78,15 @@
     "eyebrow": "Portfolio",
     "title": "Projets en vedette",
     "subtitle": "Filtrer par domaine",
+    "caseStudyTitle": "Étude de cas",
+    "caseStudySubtitle": "Résumé du projet, rôle, outils et état d'avancement.",
     "filterAll": "Tous",
     "filterNetworkSecurity": "Réseaux & sécurité",
     "filterDevelopment": "Développement",
     "filterRobotics": "IoT & systèmes embarqués",
     "filterAi": "IA / ML",
     "viewCaseStudy": "Voir l'étude de cas",
+    "backToProjects": "Retour aux projets",
     "hubTitle": "Projets",
     "hubSubtitle": "Projets sélectionnés en réseaux, sécurité, logiciel, IA et IoT.",
     "role": {
@@ -98,6 +100,7 @@
       "research": "Prototype de recherche",
       "inProgress": "En cours",
       "study": "Étude · 2026/2027",
+      "studyInProgress": "Étude et marketplace en cours · 2026/2027",
       "comingSoon": "Documentation du projet à venir"
     },
     "category": {
@@ -118,7 +121,7 @@
       },
       "gan-sr": {
         "title": "Super-résolution d'images par GAN",
-        "outcome": "Projet de super-résolution ×4 utilisant plus de 200 000 images, évalué avec PSNR, SSIM et MSE."
+        "outcome": "Prototype Python de super-résolution d'images par GAN, avec un agrandissement ×4. Le projet utilise plus de 200 000 images et évalue la qualité de reconstruction avec PSNR, SSIM et MSE."
       },
       "realtime-chat": {
         "title": "Plateforme de chat temps réel",
@@ -128,17 +131,13 @@
         "title": "Suivi solaire et climatique par IoT",
         "outcome": "Projet du hackathon Falsafa réunissant suivi solaire, automatisation climatique et détection de présence dans une plateforme web temps réel."
       },
-      "freelancing-marketplace": {
-        "title": "Marketplace de freelancing",
-        "outcome": "Marketplace en cours de réalisation avec Django et Next.js, et inscription en deux étapes avec MetaMask et Google."
-      },
       "taktikprod": {
         "title": "Gestion de production TaktikProd",
         "outcome": "Application de gestion de production développée avec React, Express et MongoDB selon Scrum."
       },
       "leaflancer": {
-        "title": "Étude entrepreneuriale Leaflancer",
-        "outcome": "Étude entrepreneuriale couvrant l'analyse de marché, le modèle économique et le plan de financement."
+        "title": "Leaflancer — Étude et marketplace",
+        "outcome": "Étude entrepreneuriale couvrant l'analyse de marché, le modèle économique et le plan de financement, associée à une marketplace de freelancing en cours avec Django et Next.js et une inscription en deux étapes via MetaMask et Google."
       }
     }
   },

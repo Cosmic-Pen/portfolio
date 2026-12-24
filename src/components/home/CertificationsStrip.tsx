@@ -5,14 +5,13 @@ import { Award, Network } from "lucide-react";
 import { socialLinks } from "@/lib/links";
 
 const badges: {
-  key: "ccna" | "ccnp" | "cyberOps" | "industrial" | "huawei" | "credly";
+  key: "ccna" | "ccnp" | "cyberOps" | "huawei" | "credly";
   icon: typeof Network | typeof Award;
   href?: string;
 }[] = [
   { key: "ccna", icon: Network },
   { key: "ccnp", icon: Network },
   { key: "cyberOps", icon: Network },
-  { key: "industrial", icon: Network },
   { key: "huawei", icon: Network },
   { key: "credly", icon: Award, href: socialLinks.credly },
 ];

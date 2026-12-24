@@ -3,7 +3,7 @@
 import { useState, useMemo } from "react";
 import { AnimatePresence } from "framer-motion";
 import { useTranslations } from "next-intl";
-import { projects } from "@/data/projects";
+import { projects, type ProjectCategory } from "@/data/projects";
 import { ProjectCard } from "./ProjectCard";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { cn } from "@/lib/utils";
@@ -32,13 +32,13 @@ export function FeaturedProjects({ skillFilter }: { skillFilter?: string }) {
   const filtered = useMemo(() => {
     const list = projects.filter((p) => p.featured);
     if (activeFilter === "all") return list;
-    if (activeFilter === "networkSecurity")
-      return list.filter((p) => p.category === "networkSecurity");
-    if (activeFilter === "development")
-      return list.filter((p) => p.category === "development");
-    if (activeFilter === "robotics")
-      return list.filter((p) => p.category === "robotics");
-    return list.filter((p) => p.category === "ai");
+    const hasCategory = (category: ProjectCategory) =>
+      list.filter(
+        (project) =>
+          project.category === category ||
+          project.additionalCategories?.includes(category),
+      );
+    return hasCategory(activeFilter);
   }, [activeFilter]);
 
   const pills: { id: Filter; label: string }[] = [

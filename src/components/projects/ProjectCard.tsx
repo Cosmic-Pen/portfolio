@@ -25,7 +25,10 @@ export function ProjectCard({ project, index = 0 }: ProjectCardProps) {
     title: string;
     outcome: string;
   };
-  const categoryLabel = t(`category.${project.category}`);
+  const categories = [
+    project.category,
+    ...(project.additionalCategories ?? []),
+  ];
 
   const roleLabel = t(project.roleKey);
   const status = t(project.statusKey);
@@ -41,14 +44,19 @@ export function ProjectCard({ project, index = 0 }: ProjectCardProps) {
       className="group flex flex-col overflow-hidden rounded-xl border border-border bg-bg-elevated transition-all duration-300 hover:-translate-y-1 hover:border-accent-cyan/30 hover:shadow-[0_12px_40px_rgba(34,211,238,0.08)]"
     >
       <div className="flex h-32 items-center justify-center border-b border-border bg-gradient-to-br from-bg-primary to-bg-elevated grid-bg">
-        <span
-          className={cn(
-            "font-mono text-xs uppercase tracking-wider",
-            categoryColors[project.category] ?? "text-text-muted",
-          )}
-        >
-          {categoryLabel}
-        </span>
+        <div className="flex flex-wrap justify-center gap-2">
+          {categories.map((category) => (
+            <span
+              key={category}
+              className={cn(
+                "font-mono text-xs uppercase tracking-wider",
+                categoryColors[category] ?? "text-text-muted",
+              )}
+            >
+              {t(`category.${category}`)}
+            </span>
+          ))}
+        </div>
       </div>
       <div className="flex flex-1 flex-col p-5">
         <h3 className="font-display text-lg font-semibold text-text-primary">

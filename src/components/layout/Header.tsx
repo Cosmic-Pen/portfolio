@@ -12,8 +12,6 @@ import { cn } from "@/lib/utils";
 const navKeys = [
   { href: "/", key: "home" },
   { href: "/projects", key: "projects" },
-  { href: "/projects/development", key: "development" },
-  { href: "/projects/robotics-iot", key: "roboticsIot" },
   { href: "/experience", key: "experience" },
   { href: "/engagements", key: "engagements" },
   { href: "/about", key: "about" },

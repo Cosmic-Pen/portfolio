@@ -7,8 +7,8 @@ import { ProjectSection } from "./ProjectSection";
 const devIds = [
   "gan-sr",
   "realtime-chat",
-  "freelancing-marketplace",
   "taktikprod",
+  "leaflancer",
 ];
 
 export function DevelopmentSections() {

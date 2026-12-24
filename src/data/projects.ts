@@ -15,12 +15,14 @@ export type ProjectStatusKey =
   | "status.completed"
   | "status.research"
   | "status.inProgress"
-  | "status.study";
+  | "status.study"
+  | "status.studyInProgress";
 
 export type Project = {
   id: string;
   anchor: string;
   category: ProjectCategory;
+  additionalCategories?: ProjectCategory[];
   featured?: boolean;
   roleKey: ProjectRoleKey;
   statusKey: ProjectStatusKey;
@@ -37,7 +39,7 @@ export const projects: Project[] = [
     roleKey: "role.research",
     statusKey: "status.research",
     tech: ["IEEE 802.11", "4-gram features", "Random Forest", "AWID"],
-    link: "/projects#wids",
+    link: "/projects/wids",
   },
   {
     id: "wips",
@@ -47,7 +49,7 @@ export const projects: Project[] = [
     roleKey: "role.research",
     statusKey: "status.research",
     tech: ["Wi-Fi security", "PPO", "Simulation", "Virtual lab"],
-    link: "/projects#wips",
+    link: "/projects/wips",
   },
   {
     id: "gan-sr",
@@ -57,16 +59,7 @@ export const projects: Project[] = [
     roleKey: "role.project",
     statusKey: "status.completed",
     tech: ["Python", "GAN", "Computer Vision", "Deep Learning"],
-    link: "/projects/development#gansr",
-  },
-  {
-    id: "freelancing-marketplace",
-    anchor: "freelancing-marketplace",
-    category: "development",
-    roleKey: "role.project",
-    statusKey: "status.inProgress",
-    tech: ["Django", "Next.js", "MetaMask", "Google"],
-    link: "/projects/development#freelancing-marketplace",
+    link: "/projects/gan-sr",
   },
   {
     id: "realtime-chat",
@@ -76,7 +69,7 @@ export const projects: Project[] = [
     roleKey: "role.project",
     statusKey: "status.completed",
     tech: ["Node.js", "React", "MySQL", "WebSockets"],
-    link: "/projects/development#realtime-chat",
+    link: "/projects/realtime-chat",
   },
   {
     id: "smart-campus",
@@ -91,7 +84,7 @@ export const projects: Project[] = [
       "Presence detection",
       "Real-time web",
     ],
-    link: "/projects/robotics-iot#smart-campus",
+    link: "/projects/smart-campus",
   },
   {
     id: "taktikprod",
@@ -100,15 +93,25 @@ export const projects: Project[] = [
     roleKey: "role.project",
     statusKey: "status.completed",
     tech: ["React", "Express", "MongoDB", "Scrum"],
-    link: "/projects/development#taktikprod",
+    link: "/projects/taktikprod",
   },
   {
     id: "leaflancer",
     anchor: "leaflancer",
     category: "entrepreneurship",
+    additionalCategories: ["development"],
+    featured: true,
     roleKey: "role.study",
-    statusKey: "status.study",
-    tech: ["Market analysis", "Business model", "Financing plan"],
-    link: "/projects#leaflancer",
+    statusKey: "status.studyInProgress",
+    tech: [
+      "Django",
+      "Next.js",
+      "MetaMask",
+      "Google",
+      "Market analysis",
+      "Business model",
+      "Financing plan",
+    ],
+    link: "/projects/leaflancer",
   },
 ];
