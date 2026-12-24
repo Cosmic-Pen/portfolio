@@ -17,6 +17,9 @@
     "openMenu": "Open navigation menu",
     "closeMenu": "Close navigation menu"
   },
+  "theme": {
+    "toggle": "Toggle light and dark mode"
+  },
   "hero": {
     "name": "Hedhli Saber",
     "eyebrow": "ENIG · 3rd-year Communications & Network Engineering · Bizerte, Tunisia",

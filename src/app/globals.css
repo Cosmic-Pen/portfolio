@@ -10,6 +10,20 @@
   --accent-cyan: #22d3ee;
   --accent-amber: #f59e0b;
   --accent-green: #34d399;
+  --button-primary-text: #0b0f14;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg-primary: #f3f7fa;
+  --bg-elevated: #ffffff;
+  --border: #d6e0e8;
+  --text-primary: #14232d;
+  --text-muted: #526574;
+  --accent-cyan: #087c96;
+  --accent-amber: #9a5800;
+  --accent-green: #137650;
+  --button-primary-text: #ffffff;
 }
 
 @theme inline {
@@ -21,6 +35,7 @@
   --color-accent-cyan: var(--accent-cyan);
   --color-accent-amber: var(--accent-amber);
   --color-accent-green: var(--accent-green);
+  --color-button-primary-text: var(--button-primary-text);
   --font-sans: var(--font-inter);
   --font-display: var(--font-space-grotesk);
   --font-mono: var(--font-jetbrains);
@@ -38,8 +53,8 @@ html {
 
 body {
   background:
-    radial-gradient(70rem 38rem at 5% -10%, rgb(34 211 238 / 6%), transparent 68%),
-    radial-gradient(60rem 38rem at 100% 24%, rgb(52 211 153 / 4%), transparent 70%),
+    radial-gradient(70rem 38rem at 5% -10%, color-mix(in srgb, var(--accent-cyan) 7%, transparent), transparent 68%),
+    radial-gradient(60rem 38rem at 100% 24%, color-mix(in srgb, var(--accent-green) 5%, transparent), transparent 70%),
     var(--bg-primary);
   background-attachment: fixed;
   color: var(--text-primary);

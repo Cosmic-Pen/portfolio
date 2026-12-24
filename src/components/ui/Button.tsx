@@ -23,7 +23,7 @@ export function Button({
 
   const variants = {
     primary:
-      "bg-accent-cyan text-[#0b0f14] hover:brightness-110 glow-cyan",
+      "bg-accent-cyan text-button-primary-text hover:brightness-110 glow-cyan",
     secondary:
       "border border-border bg-bg-elevated text-text-primary hover:border-accent-cyan/50",
     ghost: "text-accent-cyan hover:bg-bg-elevated",

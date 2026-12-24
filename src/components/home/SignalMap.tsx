@@ -23,7 +23,7 @@ function Packet({
   return (
     <motion.circle
       r="2.2"
-      fill="#38BDF8"
+      fill="var(--accent-cyan)"
       initial={{ opacity: 0 }}
       animate={{
         cx: [from.x, to.x],
@@ -75,7 +75,7 @@ export function SignalMap() {
           cy={hub.y}
           r="36"
           fill="none"
-          stroke="#38BDF8"
+          stroke="var(--accent-cyan)"
           strokeWidth="1"
           initial={{ opacity: 0.35, scale: 0.9 }}
           animate={{ opacity: 0, scale: 1.3 }}
@@ -87,7 +87,7 @@ export function SignalMap() {
           cy={hub.y}
           r="27"
           fill="var(--bg-elevated)"
-          stroke="#38BDF8"
+          stroke="var(--accent-cyan)"
           strokeOpacity="0.65"
           strokeWidth="1.2"
         />
@@ -107,7 +107,7 @@ export function SignalMap() {
           y={hub.y + 10}
           textAnchor="middle"
           fontSize="8"
-          fill="#38BDF8"
+          fill="var(--accent-cyan)"
           fontFamily="monospace"
           letterSpacing="1.2"
         >
@@ -121,7 +121,7 @@ export function SignalMap() {
               cy={node.y}
               r="12"
               fill="none"
-              stroke="#38BDF8"
+              stroke="var(--accent-cyan)"
               strokeWidth="0.8"
               initial={{ opacity: 0.55, scale: 1 }}
               animate={{ opacity: 0, scale: 1.9 }}
@@ -138,7 +138,7 @@ export function SignalMap() {
               cy={node.y}
               r="7"
               fill="var(--bg-elevated)"
-              stroke="#38BDF8"
+              stroke="var(--accent-cyan)"
               strokeWidth="1.5"
             />
             <text
