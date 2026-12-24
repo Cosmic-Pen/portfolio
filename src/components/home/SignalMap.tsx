@@ -43,7 +43,7 @@ function Packet({
 
 export function SignalMap() {
   return (
-    <div className="relative hidden w-full max-w-xs lg:block" aria-hidden>
+    <div className="relative w-full max-w-xs" aria-hidden>
       <svg viewBox="0 0 320 240" className="h-auto w-full">
         {nodes.map((node, index) => (
           <motion.line

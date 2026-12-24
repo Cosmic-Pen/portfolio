@@ -13,10 +13,10 @@ export function SectionHeader({
 }: SectionHeaderProps) {
   return (
     <div className={align === "center" ? "text-center" : ""}>
-      <p className="font-mono text-xs uppercase tracking-[0.2em] text-accent-cyan">
+      <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-accent-cyan sm:text-xs">
         {eyebrow}
       </p>
-      <h2 className="mt-2 font-display text-2xl font-semibold tracking-tight text-text-primary sm:text-3xl">
+      <h2 className="mt-3 font-display text-3xl font-semibold tracking-[-0.035em] text-text-primary sm:text-4xl">
         {title}
       </h2>
       {subtitle && (

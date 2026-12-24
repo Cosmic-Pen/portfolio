@@ -45,7 +45,6 @@ export function SkillsByCategory() {
               transition={{ delay: i * 0.08, duration: 0.4 }}
               className="rounded-xl border border-border bg-bg-elevated p-5"
             >
-              {/* Category label — muted, not amber */}
               <p className="font-mono text-[10px] uppercase tracking-[0.18em] text-text-muted">
                 {t(`groups.${key}`)}
               </p>
@@ -55,8 +54,8 @@ export function SkillsByCategory() {
                   <span
                     key={skill}
                     className={cn(
-                      "rounded-md border border-border bg-bg-primary px-3 py-1 font-mono text-xs text-text-muted",
-                      "transition-all duration-200 hover:border-sky-400/40 hover:text-sky-400",
+                      "rounded-lg border border-border/80 bg-bg-primary/75 px-3 py-1.5 font-mono text-xs text-text-muted",
+                      "transition-all duration-200 hover:border-accent-cyan/40 hover:text-accent-cyan",
                     )}
                   >
                     {skill}
