@@ -42,7 +42,6 @@ const projectMarks: Record<string, string> = {
   "gan-sr": "4×",
   "realtime-chat": "RT",
   "smart-campus": "IoT",
-  taktikprod: "TP",
   leaflancer: "LL",
 };
 

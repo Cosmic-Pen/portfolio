@@ -7,7 +7,6 @@ import { ProjectSection } from "./ProjectSection";
 const devIds = [
   "gan-sr",
   "realtime-chat",
-  "taktikprod",
   "leaflancer",
 ];
 

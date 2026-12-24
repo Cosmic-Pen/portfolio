@@ -87,15 +87,6 @@ export const projects: Project[] = [
     link: "/projects/smart-campus",
   },
   {
-    id: "taktikprod",
-    anchor: "taktikprod",
-    category: "development",
-    roleKey: "role.project",
-    statusKey: "status.completed",
-    tech: ["React", "Express", "MongoDB", "Scrum"],
-    link: "/projects/taktikprod",
-  },
-  {
     id: "leaflancer",
     anchor: "leaflancer",
     category: "entrepreneurship",

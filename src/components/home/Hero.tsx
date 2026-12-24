@@ -44,14 +44,6 @@ export function Hero() {
             {t("tagline")}
           </p>
 
-          <div className="mt-5 inline-flex items-center gap-2 rounded-full border border-accent-green/20 bg-accent-green/5 px-3 py-1.5 text-xs font-medium text-accent-green">
-            <span className="relative flex h-2 w-2">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent-green opacity-40" />
-              <span className="relative inline-flex h-2 w-2 rounded-full bg-accent-green" />
-            </span>
-            {t("availability")}
-          </div>
-
           <p className="mt-5 max-w-xl text-base leading-7 text-text-muted sm:text-lg sm:leading-8">
             {t("subhead")}
           </p>

@@ -21,7 +21,6 @@
     "name": "Hedhli Saber",
     "eyebrow": "ENIG · 3e année en génie des communications et réseaux · Bizerte, Tunisie",
     "tagline": "Réseaux, cybersécurité et systèmes connectés.",
-    "availability": "À la recherche d’un stage PFE",
     "photoCaption": "ENIG · Bizerte, Tunisie",
     "mapLabel": "Carte réseau / sécurité",
     "mapStatus": "Connecté",
@@ -140,10 +139,6 @@
         "title": "Suivi solaire et climatique par IoT",
         "outcome": "Projet du hackathon Falsafa réunissant suivi solaire, automatisation climatique et détection de présence dans une plateforme web temps réel."
       },
-      "taktikprod": {
-        "title": "Gestion de production TaktikProd",
-        "outcome": "Application de gestion de production développée avec React, Express et MongoDB selon Scrum."
-      },
       "leaflancer": {
         "title": "Leaflancer — Étude et marketplace",
         "outcome": "Étude entrepreneuriale couvrant l'analyse de marché, le modèle économique et le plan de financement, associée à une marketplace de freelancing en cours avec Django et Next.js et une inscription en deux étapes via MetaMask et Google."
@@ -174,8 +169,8 @@
       "title": "Stagiaire ingénieur — Accès distant sécurisé",
       "company": "FALKU Robotics & Machine Vision",
       "period": "Juillet–août 2026",
-      "b1": "Étude de l'accès distant sécurisé pour la maintenance de robots industriels selon Purdue, ISA-95, IEC 62443 et les principes Zero Trust, notamment MFA et RBAC.",
-      "b2": "Évaluation de 22 solutions et sélection de trois pistes : IXON IXrouter3 avec IXON Cloud, Moxa MRC-1002-T avec NetBird, et Advantech ICR-3200 avec NetBird sous Docker.",
+      "b1": "Apprentissages : comprendre comment Purdue et ISA-95 structurent les environnements industriels, et étudier l'application d'IEC 62443 et des contrôles Zero Trust (MFA, RBAC) à la maintenance distante sécurisée de robots.",
+      "b2": "Tâche : évaluer 22 solutions et présélectionner IXON IXrouter3 avec IXON Cloud, Moxa MRC-1002-T avec NetBird, et Advantech ICR-3200 avec NetBird sous Docker.",
       "b3": "Livrables : matrice comparative Excel, rapport technique de 24 pages, présentation de 30 diapositives et bouton physique d'arrêt d'urgence.",
       "b4": "L'évaluation était théorique ; aucun test pratique des solutions n'a été réalisé."
     },
@@ -184,9 +179,9 @@
       "title": "Stagiaire technicien réseau",
       "company": "Tunisie Telecom",
       "period": "Août 2025",
-      "b1": "Maintenance de 15+ lignes ADSL/VDSL en conditions opérationnelles.",
-      "b2": "Diagnostic d'atténuation de signal avec NetScan et mesures terrain.",
-      "b3": "Configuration de 15+ modems sur 30+ tournées terrain."
+      "b1": "Apprentissages : diagnostiquer l'atténuation du signal ADSL/VDSL avec NetScan et des mesures terrain.",
+      "b2": "Tâche : assurer la maintenance de 15+ lignes clients et diagnostiquer les pannes signalées.",
+      "b3": "Configuration de 15+ modems au cours de 30+ visites terrain."
     }
   },
   "engagements": {

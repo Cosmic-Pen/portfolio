@@ -21,7 +21,6 @@
     "name": "Hedhli Saber",
     "eyebrow": "ENIG · 3rd-year Communications & Network Engineering · Bizerte, Tunisia",
     "tagline": "Networks, cybersecurity & connected systems.",
-    "availability": "Seeking a PFE internship",
     "photoCaption": "ENIG · Bizerte, Tunisia",
     "mapLabel": "Network / security map",
     "mapStatus": "Connected",
@@ -140,10 +139,6 @@
         "title": "IoT Solar & Climate Monitoring",
         "outcome": "Hackathon Falsafa project combining solar monitoring, climate automation and presence detection with a real-time web platform."
       },
-      "taktikprod": {
-        "title": "TaktikProd Production Management",
-        "outcome": "Production-management application built with React, Express and MongoDB using Scrum."
-      },
       "leaflancer": {
         "title": "Leaflancer — Business Study & Marketplace",
         "outcome": "Entrepreneurial study covering market analysis, a business model and a financing plan, alongside an in-progress Django and Next.js freelancing marketplace with two-step sign-up using MetaMask and Google."
@@ -174,9 +169,9 @@
       "title": "Engineering Intern — Secure Remote Access",
       "company": "FALKU Robotics & Machine Vision",
       "period": "July–August 2026",
-      "b1": "Studied secure remote maintenance for industrial robots using the Purdue Model, ISA-95, IEC 62443 and Zero Trust principles, including MFA and RBAC.",
-      "b2": "Evaluated 22 solutions and shortlisted IXON IXrouter3 with IXON Cloud, Moxa MRC-1002-T with NetBird, and Advantech ICR-3200 with NetBird in Docker.",
-      "b3": "Delivered an Excel comparison matrix, a 24-page technical report, a 30-slide presentation, and a physical emergency kill switch.",
+      "b1": "Learned how the Purdue Model and ISA-95 structure industrial environments, and reviewed how IEC 62443 and Zero Trust controls (MFA, RBAC) apply to secure remote robot maintenance.",
+      "b2": "Task: evaluated 22 solutions and shortlisted IXON IXrouter3 with IXON Cloud, Moxa MRC-1002-T with NetBird, and Advantech ICR-3200 with NetBird in Docker.",
+      "b3": "Deliverables: an Excel comparison matrix, a 24-page technical report, a 30-slide presentation, and a physical emergency kill switch.",
       "b4": "The assessment was theoretical; no practical solution testing was performed."
     },
     "secondarySection": "Earlier field experience",
@@ -184,9 +179,9 @@
       "title": "Network Technician Intern",
       "company": "Tunisie Telecom",
       "period": "August 2025",
-      "b1": "Maintained 15+ ADSL/VDSL customer lines in operational conditions.",
-      "b2": "Diagnosed signal attenuation using NetScan and field measurements.",
-      "b3": "Configured 15+ modems across 30+ field tours."
+      "b1": "Learned to diagnose ADSL/VDSL signal attenuation using NetScan and field measurements.",
+      "b2": "Task: maintained 15+ customer lines and investigated reported service faults.",
+      "b3": "Configured 15+ modems during 30+ field visits."
     }
   },
   "engagements": {
