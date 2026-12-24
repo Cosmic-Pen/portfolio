@@ -234,8 +234,7 @@
       "period": "Juillet–août 2026",
       "b1": "Apprentissages : comprendre comment Purdue et ISA-95 structurent les environnements industriels, et étudier l'application d'IEC 62443 et des contrôles Zero Trust (MFA, RBAC) à la maintenance distante sécurisée de robots.",
       "b2": "Tâche : évaluer 22 solutions et présélectionner IXON IXrouter3 avec IXON Cloud, Moxa MRC-1002-T avec NetBird, et Advantech ICR-3200 avec NetBird sous Docker.",
-      "b3": "Livrables : matrice comparative Excel, rapport technique de 24 pages, présentation de 30 diapositives et bouton physique d'arrêt d'urgence.",
-      "b4": "L'évaluation était théorique ; aucun test pratique des solutions n'a été réalisé."
+      "b3": "Livrables : matrice comparative Excel, rapport technique de 24 pages, présentation de 30 diapositives et bouton physique d'arrêt d'urgence."
     },
     "secondarySection": "Expérience terrain antérieure",
     "tt": {

@@ -47,7 +47,6 @@ export default async function ExperiencePage({ params }: Props) {
               <li>{t("falku.b1")}</li>
               <li>{t("falku.b2")}</li>
               <li>{t("falku.b3")}</li>
-              <li>{t("falku.b4")}</li>
             </ul>
           </article>
         </section>
