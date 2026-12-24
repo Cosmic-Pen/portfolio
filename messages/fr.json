@@ -196,16 +196,15 @@
       },
       "leaflancer": {
         "title": "Leaflancer — Étude et marketplace",
-        "outcome": "Étude entrepreneuriale et marketplace de freelancing en cours avec Django et Next.js, proposant une inscription en deux étapes via MetaMask et Google.",
+        "outcome": "Étude entrepreneuriale et marketplace de freelancing en cours avec Django et Next.js.",
         "caseStudy": {
           "work": [
             "Préparation d'une analyse de marché, d'un modèle économique et d'un plan de financement.",
-            "Développement en cours de la marketplace avec Django et Next.js.",
-            "Travail sur un parcours d'inscription en deux étapes avec MetaMask et Google."
+            "Développement en cours de la marketplace avec Django et Next.js."
           ],
           "learning": [
             "Lien entre planification entrepreneuriale, périmètre produit et réalisation.",
-            "Développement full-stack et parcours d'inscription utilisant des options d'identité externes."
+            "Exploration du développement full-stack à travers une marketplace en cours."
           ]
         }
       }

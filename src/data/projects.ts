@@ -97,8 +97,6 @@ export const projects: Project[] = [
     tech: [
       "Django",
       "Next.js",
-      "MetaMask",
-      "Google",
       "Market analysis",
       "Business model",
       "Financing plan",

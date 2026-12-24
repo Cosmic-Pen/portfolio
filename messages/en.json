@@ -196,16 +196,15 @@
       },
       "leaflancer": {
         "title": "Leaflancer — Business Study & Marketplace",
-        "outcome": "An entrepreneurial study and an in-progress freelancing marketplace built with Django and Next.js, with a two-step sign-up using MetaMask and Google.",
+        "outcome": "An entrepreneurial study and an in-progress freelancing marketplace built with Django and Next.js.",
         "caseStudy": {
           "work": [
             "Prepared a market analysis, business model, and financing plan for the entrepreneurial study.",
-            "Developing the freelancing marketplace with Django and Next.js.",
-            "Working on a two-step sign-up flow using MetaMask and Google."
+            "Developing the freelancing marketplace with Django and Next.js."
           ],
           "learning": [
             "Connecting business planning with product scope and implementation.",
-            "Exploring full-stack development and sign-up flows that use external identity options."
+            "Exploring full-stack development through an evolving marketplace project."
           ]
         }
       }
