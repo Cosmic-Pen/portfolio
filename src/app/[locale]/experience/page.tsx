@@ -31,6 +31,29 @@ export default async function ExperiencePage({ params }: Props) {
 
         <section className="mt-12">
           <h2 className="font-mono text-xs uppercase tracking-widest text-text-muted">
+            {t("falku.section")}
+          </h2>
+          <article className="mt-4 rounded-xl border border-border bg-bg-elevated p-6 md:p-8">
+            <div className="flex flex-wrap items-baseline justify-between gap-2">
+              <h3 className="font-display text-lg font-semibold text-text-primary">
+                {t("falku.title")}
+              </h3>
+              <span className="font-mono text-xs text-text-muted">
+                {t("falku.period")}
+              </span>
+            </div>
+            <p className="mt-1 text-sm text-accent-amber">{t("falku.company")}</p>
+            <ul className="mt-4 list-inside list-disc space-y-2 text-sm text-text-muted">
+              <li>{t("falku.b1")}</li>
+              <li>{t("falku.b2")}</li>
+              <li>{t("falku.b3")}</li>
+              <li>{t("falku.b4")}</li>
+            </ul>
+          </article>
+        </section>
+
+        <section className="mt-12">
+          <h2 className="font-mono text-xs uppercase tracking-widest text-text-muted">
             {t("secondarySection")}
           </h2>
           <article className="mt-4 rounded-xl border border-border bg-bg-elevated p-6 md:p-8">

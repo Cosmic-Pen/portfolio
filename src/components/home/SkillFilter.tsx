@@ -8,15 +8,15 @@ import { FeaturedProjects } from "@/components/projects/FeaturedProjects";
 const skills = [
   "Python",
   "Django",
-  "C++",
-  "SQL",
-  "Linux",
+  "Next.js",
+  "MySQL",
   "GAN",
-  "ESP32",
-  "Arduino",
   "CCNA",
   "WebSockets",
   "React",
+  "Open5GS",
+  "Nmap",
+  "WIDS",
 ];
 
 export function SkillFilter() {

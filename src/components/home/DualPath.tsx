@@ -1,12 +1,20 @@
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { SectionHeader } from "@/components/ui/SectionHeader";
-import { Cpu, Layers } from "lucide-react";
+import { Cpu, Layers, Shield } from "lucide-react";
 
 export function DualPath() {
   const t = useTranslations("dualPath");
 
   const cards = [
+    {
+      href: "/projects",
+      icon: Shield,
+      title: t("securityTitle"),
+      desc: t("securityDesc"),
+      cta: t("securityCta"),
+      accent: "text-accent-green",
+    },
     {
       href: "/projects/development",
       icon: Layers,
@@ -32,7 +40,7 @@ export function DualPath() {
         title={t("title")}
         subtitle={t("subtitle")}
       />
-      <div className="mt-8 grid gap-6 md:grid-cols-2">
+      <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         {cards.map(({ href, icon: Icon, title, desc, cta, accent }) => (
           <Link
             key={href}

@@ -8,19 +8,19 @@ import { motion } from "framer-motion";
 const skillGroups = [
   {
     key: "networks",
-    skills: ["CCNA", "Linux", "NetScan", "ADSL/VDSL"],
+    skills: ["CCNA", "NetScan", "ADSL/VDSL", "Open5GS", "UERANSIM"],
+  },
+  {
+    key: "security",
+    skills: ["IEC 62443", "Zero Trust", "MFA", "RBAC", "Nmap", "Metasploit"],
   },
   {
     key: "development",
-    skills: ["Python", "Django", "SQL", "Node.js", "React", "WebSockets"],
-  },
-  {
-    key: "embedded",
-    skills: ["ESP32", "Arduino", "Raspberry Pi", "IoT"],
+    skills: ["Python", "Django", "Next.js", "React", "Node.js", "MySQL"],
   },
   {
     key: "ai",
-    skills: ["Machine Learning", "GAN", "Computer Vision", "OpenCV"],
+    skills: ["Random Forest", "Decision Trees", "Isolation Forest", "GAN", "PPO"],
   },
 ] as const;
 

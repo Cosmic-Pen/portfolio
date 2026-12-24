@@ -1,19 +1,19 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { Award, Network, Cpu, Brain } from "lucide-react";
+import { Award, Network } from "lucide-react";
 import { socialLinks } from "@/lib/links";
 
 const badges: {
-  key: "ccna1" | "ccna2" | "ccna3" | "python" | "django" | "credly";
-  icon: typeof Network;
+  key: "ccna" | "ccnp" | "cyberOps" | "industrial" | "huawei" | "credly";
+  icon: typeof Network | typeof Award;
   href?: string;
 }[] = [
-  { key: "ccna1", icon: Network },
-  { key: "ccna2", icon: Network },
-  { key: "ccna3", icon: Network },
-  { key: "python", icon: Brain },
-  { key: "django", icon: Cpu },
+  { key: "ccna", icon: Network },
+  { key: "ccnp", icon: Network },
+  { key: "cyberOps", icon: Network },
+  { key: "industrial", icon: Network },
+  { key: "huawei", icon: Network },
   { key: "credly", icon: Award, href: socialLinks.credly },
 ];
 

@@ -15,6 +15,8 @@ const categoryColors: Record<string, string> = {
   development: "text-accent-cyan",
   robotics: "text-accent-amber",
   ai: "text-accent-green",
+  networkSecurity: "text-accent-green",
+  entrepreneurship: "text-accent-amber",
 };
 
 export function ProjectCard({ project, index = 0 }: ProjectCardProps) {
@@ -23,14 +25,14 @@ export function ProjectCard({ project, index = 0 }: ProjectCardProps) {
     title: string;
     outcome: string;
   };
+  const categoryLabel = t(`category.${project.category}`);
 
-  const roleLabel = t(
-    project.roleKey as "role.solo" | "role.team2" | "role.teamLead",
-  );
-  const status = t(project.statusKey as "status.comingSoon");
+  const roleLabel = t(project.roleKey);
+  const status = t(project.statusKey);
 
   return (
     <motion.article
+      id={project.anchor}
       layout
       initial={{ opacity: 0, y: 12 }}
       animate={{ opacity: 1, y: 0 }}
@@ -45,7 +47,7 @@ export function ProjectCard({ project, index = 0 }: ProjectCardProps) {
             categoryColors[project.category] ?? "text-text-muted",
           )}
         >
-          {project.category}
+          {categoryLabel}
         </span>
       </div>
       <div className="flex flex-1 flex-col p-5">

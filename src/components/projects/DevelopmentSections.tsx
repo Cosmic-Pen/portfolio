@@ -4,7 +4,12 @@ import { useTranslations } from "next-intl";
 import { projects } from "@/data/projects";
 import { ProjectSection } from "./ProjectSection";
 
-const devIds = ["gan-sr", "social-network", "chatbot", "realtime-chat"];
+const devIds = [
+  "gan-sr",
+  "realtime-chat",
+  "freelancing-marketplace",
+  "taktikprod",
+];
 
 export function DevelopmentSections() {
   const dev = useTranslations("development");

@@ -15,9 +15,7 @@ export function ProjectSection({
     title: string;
     outcome: string;
   };
-  const roleLabel = t(
-    project.roleKey as "role.solo" | "role.team2" | "role.teamLead",
-  );
+  const roleLabel = t(project.roleKey);
 
   return (
     <section
@@ -32,7 +30,7 @@ export function ProjectSection({
           <p className="mt-1 text-sm text-text-muted">{roleLabel}</p>
         </div>
         <span className="font-mono text-[10px] text-accent-amber">
-          {t("status.comingSoon")}
+          {t(project.statusKey)}
         </span>
       </div>
       <p className="mt-4 text-sm leading-relaxed text-text-muted">{item.outcome}</p>

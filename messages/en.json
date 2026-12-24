@@ -1,13 +1,13 @@
 {
   "meta": {
-    "title": "Hedhli Saber | Networks, IoT, Robotics & AI",
-    "description": "Communications & Networks Engineering student — field telecom experience, CCNA, Django development, computer vision, IoT, and robotics coordination. Tunisia & remote."
+    "title": "Hedhli Saber | Networks, Cybersecurity, IoT & AI",
+    "description": "Third-year Communications and Network Engineering student in Tunisia. Projects in Wi-Fi security, industrial remote access, IoT, software and applied AI; seeking a PFE internship."
   },
   "nav": {
     "home": "Home",
     "projects": "Projects",
     "development": "Development",
-    "roboticsIot": "Robotics & IoT",
+    "roboticsIot": "IoT Projects",
     "experience": "Experience",
     "engagements": "Engagements",
     "about": "About",
@@ -15,117 +15,167 @@
   },
   "hero": {
     "name": "Hedhli Saber",
-    "tagline": "Networks that connect. Systems that sense and decide.",
-    "subhead": "Engineering student at ENIG focused on building real systems. Python is my language, Django is my backend framework, and ESP32 is where my code leaves the screen and enters the physical world. I care about writing clean, working software — at every layer of the stack.",
-    "credentials": "Communications & Networks Engineering student · ENIG · IoT · Robotics · Computer Vision · Python/Django",
+    "eyebrow": "ENIG · 3rd-year Communications & Network Engineering · Bizerte, Tunisia",
+    "tagline": "Networks, cybersecurity & connected systems.",
+    "subhead": "I am a third-year engineering student at ENIG with project and field experience in telecom networks, Wi-Fi security, industrial remote access, IoT and applied AI. I am seeking a PFE internship in networks, cybersecurity, AI or software development.",
+    "credentials": "Communications & Network Engineering · ENIG · Networks · Cybersecurity · IoT · Applied AI",
     "ctaProjects": "Explore Projects",
     "ctaResume": "Download Resume",
+    "ctaPfe": "Contact about a PFE",
     "photoSoon": "Photo coming soon",
     "scrollProjects": "Projects"
   },
   "certs": {
     "label": "Certifications & credentials",
-    "ccna1": "CCNA 1",
-    "ccna2": "CCNA 2",
-    "ccna3": "CCNA 3 — in progress",
-    "python": "Python Programming",
-    "django": "Django Development",
+    "ccna": "CCNA — completed",
+    "ccnp": "CCNP Enterprise — in progress",
+    "cyberOps": "Cisco CyberOps — in progress",
+    "industrial": "Cisco Industrial Networking — in progress",
+    "huawei": "Huawei ICT Competition — in progress",
     "credly": "View all on Credly"
+  },
+  "trust": {
+    "ccna": "CCNA completed · CCNP Enterprise in progress",
+    "enigrobots": "ENIGROBOTS 7.0 · operations team coordination",
+    "stack": "Python · Django · React · network security"
   },
   "aboutSnapshot": {
     "eyebrow": "About Me",
-    "title": "Engineering connected systems",
-    "subtitle": "Communications & Networks student building reliable infrastructure, intelligent software, and embedded prototypes.",
-    "p1Title": "Network Operations",
-    "p1Desc": "Field telecom experience — line maintenance, signal diagnostics, and modem configuration.",
-    "p2Title": "Embedded & IoT",
-    "p2Desc": "Sensor integration, edge hardware, and real-time coordination for smart environments.",
-    "p3Title": "Software & AI",
-    "p3Desc": "Python/Django applications, computer vision, and applied machine learning."
+    "title": "Networks, security & intelligent systems",
+    "subtitle": "Third-year Communications and Network Engineering student combining telecom field experience with security, IoT and software projects.",
+    "p1Title": "Networks & cybersecurity",
+    "p1Desc": "Telecom line maintenance and a study of secure remote access for industrial robots, alongside Wi-Fi intrusion detection and prevention research.",
+    "p2Title": "IoT & connected systems",
+    "p2Desc": "Project work on solar monitoring, climate automation, presence detection and a real-time web platform.",
+    "p3Title": "Software & applied AI",
+    "p3Desc": "Full-stack projects and machine-learning prototypes, including image super-resolution and Wi-Fi traffic analysis."
   },
   "skillsGrouped": {
     "eyebrow": "Technical Expertise",
     "title": "Skills & Technologies",
-    "subtitle": "Proficient across networking, full-stack development, embedded systems, and applied AI.",
+    "subtitle": "Selected tools and methods used in coursework and projects; experience varies by topic.",
     "groups": {
       "networks": "Networks & Infrastructure",
+      "security": "Cybersecurity & Industrial OT",
       "development": "Software Development",
-      "embedded": "Embedded & IoT",
       "ai": "AI & Computer Vision"
     }
   },
   "dualPath": {
-    "eyebrow": "Engineering Lanes",
-    "title": "Two engineering lanes",
-    "subtitle": "Explore software & AI development or robotics, IoT, and edge systems.",
+    "eyebrow": "Areas of work",
+    "title": "Explore my engineering areas",
+    "subtitle": "Projects across networking and security, software and AI, and IoT systems.",
+    "securityTitle": "Networks & Cybersecurity",
+    "securityDesc": "Telecom field work, Wi-Fi security research, and secure remote access concepts for industrial environments.",
+    "securityCta": "View network and security projects",
     "devTitle": "Software & AI Development",
-    "devDesc": "Full-stack platforms, real-time systems, and deep learning — centered on Python and Django.",
+    "devDesc": "Full-stack applications, real-time systems, and applied machine-learning projects.",
     "devCta": "View development work",
-    "iotTitle": "Robotics, IoT & Edge Systems",
-    "iotDesc": "Smart campus prototypes, sensors, energy integration, and embedded coordination for real environments.",
-    "iotCta": "View robotics & IoT work"
+    "iotTitle": "IoT & Connected Systems",
+    "iotDesc": "IoT project work involving solar monitoring, climate automation, presence detection, and a real-time web platform.",
+    "iotCta": "View IoT projects"
   },
   "projects": {
     "eyebrow": "Portfolio",
     "title": "Featured projects",
-    "subtitle": "Filter by engineering lane",
+    "subtitle": "Filter by area",
     "filterAll": "All",
+    "filterNetworkSecurity": "Networks & Security",
     "filterDevelopment": "Development",
-    "filterRobotics": "Robotics & IoT",
+    "filterRobotics": "IoT & Embedded",
     "filterAi": "AI / ML",
     "viewCaseStudy": "View case study",
     "hubTitle": "Projects",
-    "hubSubtitle": "Selected engineering work across software, AI, and embedded systems.",
+    "hubSubtitle": "Selected engineering work across networks, security, software, AI and IoT.",
     "role": {
-      "solo": "Solo — development",
-      "team2": "2 members — development",
-      "teamLead": "Team — IoT project lead"
+      "research": "Research project",
+      "project": "Engineering project",
+      "projectLead": "Project lead",
+      "study": "Entrepreneurial study"
     },
     "status": {
-      "comingSoon": "Code & media coming soon"
+      "completed": "Completed project",
+      "research": "Research prototype",
+      "inProgress": "In progress",
+      "study": "Study · 2026/2027",
+      "comingSoon": "Project material coming soon"
+    },
+    "category": {
+      "networkSecurity": "Networks & Security",
+      "development": "Development",
+      "robotics": "IoT & Embedded",
+      "ai": "AI / ML",
+      "entrepreneurship": "Entrepreneurship"
     },
     "items": {
+      "wids": {
+        "title": "Wi-Fi Intrusion Detection System (WIDS)",
+        "outcome": "Research prototype for detecting deauthentication/disassociation and Evil Twin activity from Wi-Fi traffic. Extracts 4-gram features over 10-second windows, compares Random Forest, Decision Tree and Isolation Forest, and uses an IEEE 802.11 monitor-mode testbed and the AWID dataset."
+      },
+      "wips": {
+        "title": "Wi-Fi Intrusion Prevention with PPO (WIPS)",
+        "outcome": "A PPO agent selects from seven Wi-Fi defense actions at 10-second intervals in a simulator calibrated against a virtual lab. The study considers Deauth, Evil Twin and botnet scenarios; it has not been validated in a live, closed-loop network."
+      },
       "gan-sr": {
         "title": "GAN Image Super-Resolution",
-        "outcome": "Sharp 4× image upscaling trained on 200,000+ images, evaluated with PSNR, SSIM, and MSE."
-      },
-      "social-network": {
-        "title": "Social Network Platform",
-        "outcome": "Solo Django platform with auth, structured data models, and extensible app architecture."
-      },
-      "chatbot": {
-        "title": "AI Chatbot Integration",
-        "outcome": "Conversational AI layer integrated into Django application logic and user context."
+        "outcome": "A 4× image super-resolution project using 200,000+ images, evaluated with PSNR, SSIM and MSE."
       },
       "realtime-chat": {
         "title": "Real-Time Chat Platform",
         "outcome": "Real-time messaging with WebSockets, React front end, and MySQL persistence."
       },
       "smart-campus": {
-        "title": "Smart Campus IoT System",
-        "outcome": "Solar energy monitoring, climate sensors, and a real-time web coordination layer for campus subsystems."
+        "title": "IoT Solar & Climate Monitoring",
+        "outcome": "Hackathon Falsafa project combining solar monitoring, climate automation and presence detection with a real-time web platform."
+      },
+      "freelancing-marketplace": {
+        "title": "Freelancing Marketplace",
+        "outcome": "In-progress Django and Next.js marketplace with a two-step sign-up flow using MetaMask and Google."
+      },
+      "taktikprod": {
+        "title": "TaktikProd Production Management",
+        "outcome": "Production-management application built with React, Express and MongoDB using Scrum."
+      },
+      "leaflancer": {
+        "title": "Leaflancer Entrepreneurial Study",
+        "outcome": "Entrepreneurial study covering market analysis, a business model and a financing plan."
       }
     }
   },
   "development": {
     "title": "Full-Stack & Software Development",
-    "subtitle": "Python-first systems — Django at the core, real-time and ML where the problem demands it.",
+    "subtitle": "Selected full-stack, real-time and machine-learning projects.",
     "comingSoon": "Repository and media — coming soon"
   },
   "robotics": {
-    "title": "Robotics, IoT & Edge Systems",
-    "subtitle": "Sense, actuate, and coordinate — hardware in the field, intelligence at the edge.",
+    "title": "IoT & Connected Systems",
+    "subtitle": "Project work in IoT monitoring, climate automation, presence detection and real-time web systems.",
+    "systemTitle": "Falsafa IoT project areas",
+    "solarMonitoring": "Solar monitoring",
+    "climateAutomation": "Climate automation",
+    "presenceDetection": "Presence detection",
+    "realtimePlatform": "Real-time web platform",
     "galleryPlaceholder": "Event and project media — coming soon",
     "comingSoon": "Diagrams and gallery — coming soon"
   },
   "experience": {
     "title": "Experience",
-    "subtitle": "Hands-on engineering in the field and in project delivery — from telecom operations to robotics coordination.",
+    "subtitle": "Field and engineering experience across industrial access security and telecom operations.",
+    "falku": {
+      "section": "Industrial cybersecurity internship",
+      "title": "Engineering Intern — Secure Remote Access",
+      "company": "FALKU Robotics & Machine Vision",
+      "period": "July–August 2026",
+      "b1": "Studied secure remote maintenance for industrial robots using the Purdue Model, ISA-95, IEC 62443 and Zero Trust principles, including MFA and RBAC.",
+      "b2": "Evaluated 22 solutions and shortlisted IXON IXrouter3 with IXON Cloud, Moxa MRC-1002-T with NetBird, and Advantech ICR-3200 with NetBird in Docker.",
+      "b3": "Delivered an Excel comparison matrix, a 24-page technical report, a 30-slide presentation, and a physical emergency kill switch.",
+      "b4": "The assessment was theoretical; no practical solution testing was performed."
+    },
     "secondarySection": "Earlier field experience",
     "tt": {
       "title": "Network Technician Intern",
       "company": "Tunisie Telecom",
-      "period": "Completed",
+      "period": "August 2025",
       "b1": "Maintained 15+ ADSL/VDSL customer lines in operational conditions.",
       "b2": "Diagnosed signal attenuation using NetScan and field measurements.",
       "b3": "Configured 15+ modems across 30+ field tours."
@@ -173,7 +223,7 @@
       },
       "alliance-engineers": {
         "title": "Member — Alliance of Engineers Club",
-        "org": "2 years · Robotics & Project Divisions",
+        "org": "3 years · Robotics & Project Divisions",
         "t1": "Active in robotics division projects and technical workshops.",
         "t2": "Contributed to club project initiatives and peer collaboration.",
         "media": [
@@ -189,10 +239,10 @@
   },
   "about": {
     "title": "About",
-    "p1": "I'm Hedhli Saber, a 2nd-year Communications & Networks Engineering student at the National Engineering School of Gabès (ENIG).",
-    "p2": "My work spans telecom field operations, Cisco-certified networking, and embedded plus AI systems — unified by one focus: make connected systems reliable in the real world, then make them intelligent at the edge.",
+    "p1": "I'm Hedhli Saber, a third-year Communications and Network Engineering student at ENIG (2024–present), based in Bizerte, Tunisia. I completed the preparatory cycle at IPEIK (2022–2024).",
+    "p2": "My experience includes telecom field operations, a study of secure industrial remote access, Wi-Fi security research, IoT and software/AI projects. I am seeking a PFE internship in networks, cybersecurity, AI or software development.",
     "contactTitle": "Contact",
-    "contactCta": "Let's build systems that work in the field and at the edge.",
+    "contactCta": "I am seeking a PFE internship in networks, cybersecurity, AI or software development.",
     "email": "Email",
     "linkedin": "LinkedIn",
     "github": "GitHub",

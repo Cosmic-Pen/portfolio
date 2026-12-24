@@ -3,20 +3,21 @@
 import { useState, useMemo } from "react";
 import { AnimatePresence } from "framer-motion";
 import { useTranslations } from "next-intl";
-import { projects, type ProjectCategory } from "@/data/projects";
+import { projects } from "@/data/projects";
 import { ProjectCard } from "./ProjectCard";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { cn } from "@/lib/utils";
 import { Link } from "@/i18n/navigation";
 
-type Filter = "all" | "development" | "robotics" | "ai";
+type Filter = "all" | "networkSecurity" | "development" | "robotics" | "ai";
 
 const skillToFilter: Record<string, Filter | undefined> = {
   Python: "development",
   Django: "development",
   GAN: "ai",
-  ESP32: "robotics",
-  Arduino: "robotics",
+  "IEC 62443": "networkSecurity",
+  WIDS: "networkSecurity",
+  WIPS: "networkSecurity",
 };
 
 export function FeaturedProjects({ skillFilter }: { skillFilter?: string }) {
@@ -31,6 +32,8 @@ export function FeaturedProjects({ skillFilter }: { skillFilter?: string }) {
   const filtered = useMemo(() => {
     const list = projects.filter((p) => p.featured);
     if (activeFilter === "all") return list;
+    if (activeFilter === "networkSecurity")
+      return list.filter((p) => p.category === "networkSecurity");
     if (activeFilter === "development")
       return list.filter((p) => p.category === "development");
     if (activeFilter === "robotics")
@@ -40,6 +43,7 @@ export function FeaturedProjects({ skillFilter }: { skillFilter?: string }) {
 
   const pills: { id: Filter; label: string }[] = [
     { id: "all", label: t("filterAll") },
+    { id: "networkSecurity", label: t("filterNetworkSecurity") },
     { id: "development", label: t("filterDevelopment") },
     { id: "robotics", label: t("filterRobotics") },
     { id: "ai", label: t("filterAi") },

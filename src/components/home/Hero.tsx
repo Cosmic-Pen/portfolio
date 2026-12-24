@@ -30,7 +30,7 @@ export function Hero() {
           transition={{ duration: 0.6, ease: "easeOut" }}
         >
           <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-text-muted">
-            ENIG · Communications & Networks
+            {t("eyebrow")}
           </p>
 
           <h1 className="mt-4 font-display text-5xl font-bold tracking-tight text-text-primary sm:text-6xl lg:text-7xl">
@@ -38,9 +38,7 @@ export function Hero() {
           </h1>
 
           <p className="mt-5 font-display text-xl font-medium leading-snug text-text-primary sm:text-2xl">
-            Networks that{" "}
-            <span className="text-sky-400">connect.</span>{" "}
-            Systems that sense and decide.
+            {t("tagline")}
           </p>
 
           <p className="mt-5 max-w-lg text-base leading-relaxed text-text-muted">
@@ -54,6 +52,13 @@ export function Hero() {
             <Button href={resumePath} download>
               <Download size={15} className="mr-2" />
               {t("ctaResume")}
+            </Button>
+            <Button
+              href="mailto:saberhedhli001@gmail.com"
+              variant="ghost"
+              external
+            >
+              {t("ctaPfe")}
             </Button>
           </div>
         </motion.div>

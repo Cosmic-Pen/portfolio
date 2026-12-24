@@ -6,7 +6,7 @@ import { useRef, useState } from "react";
 const nodes = [
   { id: "ccna",    label: "CCNA",    x: 15,  y: 72 },
   { id: "django",  label: "Django",  x: 38,  y: 20 },
-  { id: "esp32",   label: "ESP32",   x: 72,  y: 20 },
+  { id: "wids",    label: "WIDS",    x: 72,  y: 20 },
   { id: "python",  label: "Python",  x: 88,  y: 72 },
 ] as const;
 
